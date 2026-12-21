@@ -1103,6 +1103,14 @@ chevauchaient, Glandoulf trop près du bord droit, plaques du sol d'arène trop 
      commence à la scène du deuil (champ `chapter` encore au 4, comme en vrai). Restent : pas
      d'épilogue, réserve au même niveau que l'équipe, relevés des chapitres 3 et 4 mêlés,
      `ChapterStart.spend_talent_points` à adapter à l'arbre d'anneaux.
+190. **Sauvegardes de début de chapitre** (21 décembre, l'auteur les redemande : il veut les
+     voir dans « Charger »). `tools/sauvegardes_chapitres.gd` écrit une vraie sauvegarde par
+     chapitre, de 2 à 7, dans l'emplacement qui porte son numéro, à partir des mêmes
+     descriptions que « Choisir un chapitre ». Il ne touche jamais un emplacement occupé (sauf
+     argument `remplacer`), ni l'emplacement 1, ni les sauvegardes automatiques. Ces fichiers
+     sont figés : les régénérer avec `remplacer` après une évolution du jeu (arbre d'anneaux).
+     Limite : la scène d'ouverture du chapitre 7 (`pelle_depart`) ne se joue pas depuis la
+     sauvegarde, seulement depuis « Choisir un chapitre ».
 
 ## Demandes de l'auteur : ce qui reste (18 novembre 2026, nuit)
 

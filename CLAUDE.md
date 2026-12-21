@@ -187,6 +187,12 @@ reporte dans `data/chapter_starts.json` (le test le compare au vrai déroulé). 
 captures avec `HOME` détourné vers un dossier temporaire : sinon ils écrivent dans les
 sauvegardes de l'auteur.
 
+21 décembre (décision 190) : `Godot --headless --path . -s tools/sauvegardes_chapitres.gd`
+écrit une sauvegarde de début de chapitre dans les emplacements 2 à 7 de l'auteur (ajouter
+`-- remplacer` pour les régénérer après une évolution du jeu ; l'emplacement 1 est le sien).
+Un script lancé par `-s` se compile avant les autoloads : y charger par `load()` dans
+`_process`, pas par `preload`, tout script qui nomme `Database` ou `GameState`.
+
 ## Pièges connus
 
 - Manette sur Mac : lancer le jeu par `jouer.command` ou en ligne de commande, pas dans la
